@@ -118,8 +118,8 @@ github.com/prometheus/procfs v0.21.1 h1:GljZCt+zSTS+NZq88cyQ1LjZ+RCHp3uVuabBWA5+
 github.com/prometheus/procfs v0.21.1/go.mod h1:aB55Cww9pdSJVHk0hUf0inxWyyjPogFIjmHKYgMKmtY=
 github.com/rogpeppe/go-internal v1.16.0 h1:O9DK+vNMDVGLr2BeZqmpLeMjiMNkuXfcqntWbZV6S5g=
 github.com/rogpeppe/go-internal v1.16.0/go.mod h1:DrUVZyrJU+txYW5/1kwtXQSMFio52ZOxX7yM1VHvnxs=
-github.com/sap/go-generics v0.2.82 h1:NLEbYc8Bjc+2pC6wO2mLCrur5eH3SBk81+Rx/OTFrbo=
-github.com/sap/go-generics v0.2.82/go.mod h1:38jBUdop9a9qatmKlPP+zfuRnk6hNGfKlMwW6kXlFY0=
+github.com/sap/go-generics v0.2.83 h1:AwU57TQLkd361lduzHvoNBiaKOnybww8nBqfV6TlGuY=
+github.com/sap/go-generics v0.2.83/go.mod h1:vlXOeEHxGB490103+b4L0+3kZXPR1Fy6sXSJzsShpuk=
 github.com/sergi/go-diff v1.4.5 h1:3LvhZn2aCAWagLwIhga3BZiEZ82j5+oQ0vKDwkhjHCI=
 github.com/sergi/go-diff v1.4.5/go.mod h1:A0bzQcvG0E7Rwjx0REVgAGH58e96+X0MeOfepqsbeW4=
 github.com/spf13/afero v1.12.0 h1:UcOPyRBYczmFn6yvphxkn9ZEOY65cpwGKb5mL36mrqs=
