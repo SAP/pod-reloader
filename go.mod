@@ -4,8 +4,8 @@ go 1.27.5
 
 require (
 	github.com/google/uuid v1.6.0
-	github.com/onsi/ginkgo/v2 v2.41.0
-	github.com/onsi/gomega v1.47.6
+	github.com/onsi/ginkgo/v2 v2.41.1
+	github.com/onsi/gomega v1.47.7
 	github.com/pkg/errors v0.9.1
 	github.com/sap/go-generics v0.2.86
 	k8s.io/api v0.37.4
